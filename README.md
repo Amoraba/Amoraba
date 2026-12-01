@@ -1,5 +1,5 @@
 - 👋 Hi, I’m Ameen
-- 🧩 I solve real problems, from the first question to a live demo.
+- 🧩 I like to study problems, from first questions to live demos.
 - 🌱 I'm drawn to FinTech and mental health: places where a simple, clear solution changes someone's day.
 - 🎓 Studying for a master's in FinTech at National College of Ireland.
 - 💞️ Open to new opportunities. Let's connect on [LinkedIn](https://www.linkedin.com/in/amorabaa/)!
